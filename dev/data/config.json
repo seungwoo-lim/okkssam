@@ -1,0 +1,16 @@
+{
+  "passwords": {
+    "director": {
+      "salt": "d521a12c2302f51b664f53d4df5b626b",
+      "hash": "69c65257f0e6de3d7fe5d85672b2ca94ff9671777f3d592c35e3d9d8adaed5914053c58e3e9c5f3e8dd101ed398288e498625855af644df1feb62e65859e5805"
+    },
+    "teacher": {
+      "salt": "18ccc8cc0dd74740880b0152fe122665",
+      "hash": "09b18c9a6ade6214fcc258319bde64220a99d13829a518720361af58658b930b9c2381595a1264905948494b00401e2a9685eaa5321d12fb9d348c11ef000451"
+    }
+  },
+  "passwordChanged": {
+    "director": false,
+    "teacher": false
+  }
+}
