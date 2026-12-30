@@ -1,0 +1,20 @@
+[
+  {
+    "id": "efa5ccec-6870-4e9c-bc44-7b372f67a34e",
+    "name": "임지영",
+    "school": "옥정중학교",
+    "grade": "중1",
+    "birth": "2014-11-11",
+    "phone": "01037150853",
+    "parentName": "",
+    "parentPhone": "01041800853",
+    "className": "",
+    "teacher": "",
+    "enrollDate": "2026-12-30",
+    "status": "재원",
+    "leaveDate": "",
+    "memo": "",
+    "createdAt": "2026-12-30T06:00:12.983Z",
+    "updatedAt": "2026-12-30T06:01:40.930Z"
+  }
+]
